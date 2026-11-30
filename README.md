@@ -43,8 +43,9 @@
 
 ### 📈 Contribution Graph
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Ha4i001&theme=react-dark&hide_border=true)
+## 📈 Contribution Graph
 
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Ha4i001&theme=tokyo-night)
 ---
 
 > *Learning, building, experimenting, and improving — one commit at a time.*
